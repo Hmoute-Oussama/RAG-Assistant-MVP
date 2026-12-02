@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Env
+.env
+
+# Data (uploads, vector store)
+data/uploads/*
+data/chroma/*
+data/documents.json
+!data/uploads/.gitkeep
+!data/chroma/.gitkeep
+
+# Streamlit
+.streamlit/secrets.toml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/

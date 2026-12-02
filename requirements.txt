@@ -1,0 +1,22 @@
+# --- Backend / API ---
+fastapi>=0.115
+uvicorn[standard]>=0.32
+python-multipart>=0.0.9
+pydantic>=2.7
+pydantic-settings>=2.4
+python-dotenv>=1.0
+
+# --- Ingestion ---
+pymupdf>=1.24
+langchain-text-splitters>=0.3
+
+# --- Vector DB + Embeddings ---
+# chromadb embarque un embedding ONNX (all-MiniLM-L6-v2) : pas besoin de torch.
+chromadb>=0.5
+
+# --- LLM ---
+google-genai>=1.0
+
+# --- Frontend ---
+streamlit>=1.38
+requests>=2.32
